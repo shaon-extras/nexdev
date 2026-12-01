@@ -1,16 +1,16 @@
 {
-    "timestamp": "2026-11-30 15:20:20",
+    "timestamp": "2026-12-01 15:48:39",
     "meters": {
         "37006528": {
             "success": true,
             "error": null,
-            "balance_fetched": 581.65,
-            "balance_changed": false
+            "balance_fetched": 560.26,
+            "balance_changed": true
         },
         "37003664": {
             "success": true,
             "error": null,
-            "balance_fetched": -383.25,
+            "balance_fetched": -449.05,
             "balance_changed": true
         }
     }
