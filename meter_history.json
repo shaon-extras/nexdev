@@ -3,12 +3,6 @@
         "37003664": {
             "history": [
                 {
-                    "balance_date": "2026-12-06",
-                    "balance": 112.54,
-                    "usage": 39.32,
-                    "recorded_at": "2026-12-06 14:27:24"
-                },
-                {
                     "balance_date": "2026-12-07",
                     "balance": 69.84,
                     "usage": 42.7,
@@ -43,10 +37,16 @@
                     "balance": 1534.36,
                     "usage": 73.08,
                     "recorded_at": "2026-12-13 20:02:20"
+                },
+                {
+                    "balance_date": "2026-12-14",
+                    "balance": 1444.9,
+                    "usage": 89.46,
+                    "recorded_at": "2026-12-14 15:26:47"
                 }
             ],
-            "monthly_total": 677.3100000000001,
-            "last_balance": 1534.36,
+            "monthly_total": 766.7700000000001,
+            "last_balance": 1444.9,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -72,12 +72,6 @@
         },
         "37006528": {
             "history": [
-                {
-                    "balance_date": "2026-12-06",
-                    "balance": 458.2,
-                    "usage": 13.45,
-                    "recorded_at": "2026-12-06 14:27:24"
-                },
                 {
                     "balance_date": "2026-12-07",
                     "balance": 434.28,
@@ -113,10 +107,16 @@
                     "balance": 282.45,
                     "usage": 13.19,
                     "recorded_at": "2026-12-13 20:02:20"
+                },
+                {
+                    "balance_date": "2026-12-14",
+                    "balance": 250.01,
+                    "usage": 32.44,
+                    "recorded_at": "2026-12-14 15:26:47"
                 }
             ],
-            "monthly_total": 277.81,
-            "last_balance": 282.45,
+            "monthly_total": 310.25,
+            "last_balance": 250.01,
             "monthly_totals": [
                 {
                     "month": "2026-07",
@@ -142,7 +142,7 @@
         }
     },
     "last_run": {
-        "37003664": "2026-12-13 20:02:20",
-        "37006528": "2026-12-13 20:02:20"
+        "37003664": "2026-12-14 15:26:47",
+        "37006528": "2026-12-14 15:26:47"
     }
 }
